@@ -1,0 +1,12 @@
+/MDK-ARM/Gimbal_omni/
+/MDK-ARM/DebugConfig/
+/MDK-ARM/.vscode/
+/MDK-ARM/*.log
+/MDK-ARM/*.lst
+/MDK-ARM/*.scvd
+/MDK-ARM/*.uvoptx
+/MDK-ARM/*.uvguix.*
+/MDK-ARM/JLinkLog.txt
+
+Thumbs.db
+.DS_Store
