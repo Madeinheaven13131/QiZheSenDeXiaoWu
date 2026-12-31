@@ -1,0 +1,16 @@
+# Keil MDK-ARM build outputs and IDE user files
+**/MDK-ARM/ChassisV2_Manual/
+**/MDK-ARM/ChassisV2_Vehicle/
+**/MDK-ARM/Gimbal_omni/
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/.vscode/
+**/MDK-ARM/*.log
+**/MDK-ARM/*.lst
+**/MDK-ARM/*.scvd
+**/MDK-ARM/*.uvoptx
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/JLinkLog.txt
+
+# OS metadata
+Thumbs.db
+.DS_Store

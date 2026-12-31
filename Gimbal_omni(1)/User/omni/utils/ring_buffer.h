@@ -1,0 +1,21 @@
+#ifndef OMNI_UTILS_RING_BUFFER_H
+#define OMNI_UTILS_RING_BUFFER_H
+
+#include <stdint.h>
+
+/** @brief 单生产者、单消费者字节环形缓冲区。 */
+typedef struct
+{
+    uint8_t *buffer;
+    uint16_t size;
+    volatile uint16_t head;
+    volatile uint16_t tail;
+} RingBuffer_t;
+
+void RingBuffer_Init(RingBuffer_t *rb, uint8_t *buffer, uint16_t size);
+uint8_t RingBuffer_Write(RingBuffer_t *rb, uint8_t data);
+uint8_t RingBuffer_Read(RingBuffer_t *rb, uint8_t *data);
+uint16_t RingBuffer_Available(RingBuffer_t *rb);
+void RingBuffer_Clear(RingBuffer_t *rb);
+
+#endif
